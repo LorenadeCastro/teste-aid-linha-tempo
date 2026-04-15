@@ -1,21 +1,47 @@
-# Projeto: Dados Abertos MG
+# 📊 Dados Abertos MG
 
-status: ok
-progresso: 70
-repositorio: LorenadeCastro/teste-aid-linha-tempo
+## 🧾 Descrição
 
-## Descrição
-Transparência de dados públicos
+Projeto voltado à ampliação da transparência pública por meio da disponibilização de dados estruturados no estado de Minas Gerais.
+
+---
 
 ## Objetivo
-Melhorar acesso à informação
 
-## Riscos
-- Baixa adesão
-- Falta de atualização
+Promover acesso facilitado a dados públicos e apoiar a tomada de decisão baseada em evidências.
 
-## Timeline
-2025-01|Planejamento
-2025-02|Estruturação
-2025-03|Desenvolvimento
-2025-04|Entrega inicial
+---
+
+## 📊 Indicadores
+
+- 📊 Acessos mensais: 1200
+- ⬇️ Downloads: 340
+- 📈 Crescimento: +15% ao mês
+
+---
+
+## Ganhos Esperados
+
+- Transparência pública
+- Melhoria na gestão
+- Eficiência na análise de dados
+
+---
+
+## 🔗 Integrações
+
+- 🐙 https://github.com/splor-mg
+- 📊 https://github.com/orgs/splor-mg/projects/13
+- 📄 https://splor-mg.github.io/handbook/linha_do_tempo/
+
+---
+
+## Timeline Completa
+
+```mermaid
+timeline
+    title Evolução Detalhada
+    2025-01 : Planejamento estratégico
+    2025-02 : Definição técnica
+    2025-03 : Implementação
+    2025-04 : Entrega inicial

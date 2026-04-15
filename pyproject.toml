@@ -1,9 +1,9 @@
 [project]
 name = "aid-linha-do-tempo"
 version = "0.1.0"
-description = "Sistema de gestão de projetos com linha do tempo"
+description = "Sistema de linha do tempo de projetos da AID"
 authors = [
-    {name = "LorenadeCastro",email = "lorenacrg24@gmail.com"}
+    {name = "Lorena de Castro lorenacrg24@gmail.com"}
 ]
 requires-python = ">=3.12"
 dependencies = [

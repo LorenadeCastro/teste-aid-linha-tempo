@@ -1,14 +1,5 @@
 site_name: AID Linha do Tempo
+site_url: https://lorenadecastro.github.io/aid-linha-do-tempo/
 
 theme:
   name: material
-
-nav:
-  - Home: index.md
-  - Dashboard: dashboard.md
-
-extra_javascript:
-  - assets/app.js
-
-extra_css:
-  - assets/style.css
