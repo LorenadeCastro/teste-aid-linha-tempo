@@ -1,0 +1,28 @@
+[
+  {
+    "status": "ok",
+    "progresso": "70",
+    "repositorio": "LorenadeCastro/teste-aid-linha-tempo",
+    "nome": "Dados Abertos MG",
+    "timeline": [
+      {
+        "data": "2025-01",
+        "evento": "Planejamento"
+      },
+      {
+        "data": "2025-02",
+        "evento": "Estruturação"
+      },
+      {
+        "data": "2025-03",
+        "evento": "Desenvolvimento"
+      },
+      {
+        "data": "2025-04",
+        "evento": "Entrega inicial"
+      }
+    ],
+    "issues_abertas": 0,
+    "issues_fechadas": 0
+  }
+]
